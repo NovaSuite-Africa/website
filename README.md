@@ -1,55 +1,20 @@
-# 🚀 NovaSuite Africa
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-## Professional SaaS Solutions for African Businesses
+# Run and deploy your AI Studio app
 
-NovaSuite Africa est une entreprise technologique spécialisée dans le développement de logiciels professionnels pour les entreprises africaines.
+This contains everything you need to run your app locally.
 
-## 🌍 Notre Mission
+View your app in AI Studio: https://ai.studio/apps/974fac6a-5a9f-4861-872d-51839f7ed058
 
-Aider les entreprises africaines à digitaliser leurs opérations, améliorer leur productivité et accélérer leur croissance grâce à des solutions innovantes.
+## Run Locally
 
-## 💼 Nos Solutions
+**Prerequisites:**  Node.js
 
-### 🔧 MaintenaX
-Gestion des interventions et de la maintenance.
 
-### ⛽ PetroCore
-Gestion des stations-service.
-
-### 🚚 TransLogix
-Gestion du transport et de la logistique.
-
-### 🌍 Impact360
-Gestion des ONG et associations.
-
-### 🏢 ImmoSphere
-Gestion immobilière.
-
-### 🏪 CommercePro 
-Gestion des commerces.
-
-### 💊 PharmaPro 
-Gestion des pharmacies.
-
-### 🎓 SmartSchool ERP Guinée
-Gestion des établissements scolaires.
-
-## 📍 Localisation
-
-Conakry, Guinée
-
-## 📧 Contact
-
-novasuite.africa@gmail.com
-
-## 🌐 Réseaux Sociaux
-
-- LinkedIn
-- Facebook
-- Instagram
-- YouTube
-
----
-
-**NovaSuite Africa**
-*Digitaliser. Simplifier. Développer.*
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

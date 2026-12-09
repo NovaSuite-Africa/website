@@ -1,0 +1,6 @@
+{
+  "name": "NovaSuite Africa",
+  "description": "Professional enterprise SaaS solutions engineered for African businesses across commerce, healthcare, education, energy, logistics, and real estate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
